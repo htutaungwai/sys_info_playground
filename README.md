@@ -1,4 +1,4 @@
-# sys-info
+# sys-info-playground
 
 Simple Python script that prints basic Linux system information.
 
